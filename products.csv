@@ -1,0 +1,9 @@
+id,product_name,category,price_usd,stock_quantity,supplier
+1,Wireless Keyboard,Electronics,49.99,120,TechSupply Co.
+2,Standing Desk,Furniture,299.00,35,OfficePro Ltd.
+3,Noise Cancelling Headphones,Electronics,149.95,80,SoundWave Inc.
+4,Ergonomic Chair,Furniture,399.00,20,ComfortSeating Co.
+5,USB-C Hub,Electronics,34.99,200,TechSupply Co.
+6,Whiteboard,Office Supplies,89.50,60,OfficePro Ltd.
+7,Mechanical Pencil Set,Office Supplies,12.99,500,StationaryWorld
+8,Laptop Stand,Electronics,59.99,150,TechSupply Co.
